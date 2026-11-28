@@ -3,7 +3,7 @@
 
 EAPI=8
 
-inherit meson optfeature shell-completion xdg
+inherit meson optfeature shell-completion systemd toolchain-funcs xdg
 
 DESCRIPTION="A lightweight Wayland shell and bar built directly on Wayland + OpenGL ES"
 HOMEPAGE="https://noctalia.dev/ https://github.com/noctalia-dev/noctalia"
