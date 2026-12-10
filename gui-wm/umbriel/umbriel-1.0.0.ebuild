@@ -3,17 +3,18 @@
 
 EAPI=8
 
-inherit meson git-r3
+inherit meson
 
 DESCRIPTION="An independent compositor made by noctalia"
 HOMEPAGE="https://github.com/noctalia-dev/umbriel https://noctalia.dev/"
 
-EGIT_REPO_URI="https://github.com/noctalia-dev/umbriel.git"
+SRC_URI="https://github.com/noctalia-dev/umbriel/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
+S="${WORKDIR}/${PN}-${PV}"
 
 LICENSE="MIT"
 SLOT="0"
-IUSE="jemalloc screencast"
-KEYWORDS="~amd64"
+KEYWORDS="amd64"
+IUSE="+jemalloc screencast"
 
 DEPEND="
 	gui-libs/wlroots:0.20[X(+)]
