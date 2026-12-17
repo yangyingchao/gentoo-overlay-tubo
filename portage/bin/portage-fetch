@@ -51,7 +51,7 @@ if [[ ${mode} == fetch ]]; then
 	case "${uri}" in
 	http://* | https://*)
 		mdd=$(command -v misterdownloadmanager-cli 2>/dev/null) || mdd=
-		[[ -n ${mdd} ]] && run mdd "${mdd}" get -o "${dest}" "${uri}"
+		[[ -n ${mdd} ]] && run mdd "${mdd}" get -o "${dest}" "${uri}" --proxy http://127.0.0.1:7890
 		;;
 	esac
 fi
